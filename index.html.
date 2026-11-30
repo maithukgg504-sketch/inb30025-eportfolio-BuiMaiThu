@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>INB30025 – Expatriate ePortfolio</title>
+  <style>
+    :root {
+      --bg: #f8fafc;
+      --card: #ffffff;
+      --text: #0f172a;
+      --muted: #475569;
+      --accent: #0f4c81;
+      --border: #e2e8f0;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header {
+      background: var(--card);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+    .nav-wrap {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 14px 20px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px 20px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .brand { font-weight: 700; color: var(--accent); text-decoration: none; }
+    nav a {
+      color: var(--muted);
+      text-decoration: none;
+      font-size: 14px;
+      margin-left: 12px;
+    }
+    nav a:hover { color: var(--accent); }
+    main {
+      max-width: 920px;
+      margin: 28px auto 64px;
+      padding: 0 20px;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 28px;
+      margin-bottom: 24px;
+    }
+    h1 { margin: 0 0 8px; font-size: 28px; }
+    .subtitle { color: var(--muted); margin: 0 0 24px; }
+    h2 { margin: 0 0 14px; font-size: 21px; color: var(--accent); }
+    p { margin: 0 0 14px; }
+    .figure-box {
+      margin: 20px 0;
+      padding: 16px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: #f8fafc;
+    }
+    .figure-title { font-weight: 700; font-size: 14px; margin-bottom: 6px; }
+    .figure-caption { font-size: 13px; color: var(--muted); margin-top: 8px; }
+    .figure-box img { max-width: 100%; height: auto; border-radius: 6px; display: block; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="nav-wrap">
+      <a class="brand" href="#top">INB30025 ePortfolio</a>
+      <nav>
+        <a href="#sec-1">1. Background</a>
+        <a href="#sec-2">2. Pre-Departure</a>
+        <a href="#sec-3">3. Initial Experience</a>
+        <a href="#sec-4">4. Gestation</a>
+        <a href="#sec-5">5. Adjustments</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <h1>Expatriate Management Case Study: Liam Vance</h1>
+    <p class="subtitle">Melbourne, Australia to Kuala Lumpur, Malaysia (36-Month Assignment)</p>
+
+    <section id="sec-1">
+      <h2>1. Background</h2>
+      <p>Paste Section 1 text here...</p>
+      <div class="figure-box">
+        <div class="figure-title">Figure 1. Comparative Cultural Baseline Between Australia and Malaysia (GLOBE &amp; Hofstede)</div>
+        <div class="figure-caption">Comparison of Power Distance and In-Group Collectivism (GLOBE) alongside Power Distance Index and Individualism (Hofstede) framing Liam Vance, Clara, and Leo’s relocation from Melbourne to Kuala Lumpur.</div>
+      </div>
+    </section>
+
+    <section id="sec-2">
+      <h2>2. Pre-departure preparation</h2>
+      <p>Paste Section 2 text here...</p>
+    </section>
+
+    <section id="sec-3">
+      <h2>3. Initial experience</h2>
+      <p>Paste Section 3 text here...</p>
+      <div class="figure-box">
+        <div class="figure-title">Figure 2. Early Entry Indicators and Perceived Alignment vs. Immediate Execution Gap (First 90 Days)</div>
+        <div class="figure-caption">Summary of initial settling-in metrics alongside the contrast between 100% perceived verbal concurrence in early meetings and 0% immediate operational sign-offs.</div>
+      </div>
+    </section>
+
+    <section id="sec-4">
+      <h2>4. Gestation</h2>
+      <p>Paste Section 4 text here...</p>
+      <div class="figure-box">
+        <div class="figure-title">Figure 3. Gestation Friction Index Across Approval, Schedule, Emotion, and Family Spillover</div>
+        <div class="figure-caption">Baseline and adjusted intensity indices across operational approval tiers, schedule slippage, emotional oscillation, and family-to-work spillover during the gestation stage.</div>
+      </div>
+    </section>
+
+    <section id="sec-5">
+      <h2>5. Adjustments</h2>
+      <p>Paste Section 5 text here...</p>
+      <div class="figure-box">
+        <div class="figure-title">Figure 4. Adaptation Rollout, Cyclical EAP Learning, and Pre-Repatriation Horizon (36-Month Term)</div>
+        <div class="figure-caption">Progression from post-gestation adaptation and ongoing rework reduction to advance planning for repatriation and reverse culture shock ahead of assignment completion.</div>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
